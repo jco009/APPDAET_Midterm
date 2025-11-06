@@ -44,3 +44,19 @@ print(", ".join(unique_tracks))
 
 if len(participants) < 2:
     print("Not enough variety in tracks.")
+
+#Task 4
+seen_names = set()
+reported_duplicates = set()
+duplicate_found = False
+for p in participants:
+    name = p['name']
+    if name in seen_names:
+        if name not in reported_duplicates:
+            print(f"\nDuplicate name found: {name}")
+            reported_duplicates.add(name)
+            reported_duplicates = True
+    seen_names.add(name)
+
+if not duplicate_found:
+    print("\nNo duplicate names.")
