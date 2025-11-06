@@ -35,3 +35,12 @@ print("Registered participants:")
 for i, p in enumerate(participants):
     print(f"{i+1}. {p['name']} - {p['track']}")
 print("+" * 30)
+
+#Task 3
+unique_tracks = {p['track'] for p in participants}
+
+print("\nTracks offered in this event.")
+print(", ".join(unique_tracks))
+
+if len(participants) < 2:
+    print("Not enough variety in tracks.")
