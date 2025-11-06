@@ -17,3 +17,21 @@ if num_participants <= 0:
     exit()
 
 print("-" * 30)
+
+#Task 2
+for i in range(num_participants):
+    print(f"\nRegistering participant #{i+1}")
+    name = input("Enter participant name: ")
+    track = input("Enter chosen track: ")
+
+    record = {
+        "name": name,
+        "track": track,
+    }
+    participants.append(record)
+
+print("\n" + "-" * 30)
+print("Registered participants:")
+for i, p in enumerate(participants):
+    print(f"{i+1}. {p['name']} - {p['track']}")
+print("+" * 30)
