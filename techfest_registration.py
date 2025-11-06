@@ -60,3 +60,16 @@ for p in participants:
 
 if not duplicate_found:
     print("\nNo duplicate names.")
+
+#Task 5
+track_summary = {}
+
+for p in participants:
+    track = p['track']
+    track_summary[track] = track_summary.get(track, 0) + 1
+
+print("\nParticipants per track: ")
+for track, count in track_summary.items():
+    print(f"{track}: {count}")
+
+print("\n--- Registration Complete ---")
